@@ -2,7 +2,7 @@
 
 ## Hello there, fellow developers! <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30">
 
-<img src="https://i.imgur.com/dTYwdG1.gif" width="300" alt="Welcome!"/>
+<img src="https://raw.githubusercontent.com/BipashaBi/BipashaBi/main/BipashaBi.gif" width="300" alt="Welcome to BipashaBi's GitHub!"/>
 
 ### I'm Bipasha Biswas.
 
@@ -14,7 +14,7 @@ Currently exploring systems engineering, MLOps and open source.
 Feel free to explore my repositories, raise issues or submit PRs.  
 You can find more of my work [here](https://bipasha-biswas.pages.dev/) or simply [say hello](mailto:bipashab497@gmail.com).
 
-*Happy coding!* ☕
+*Happy coding!* â˜•
 
 <br>
 
