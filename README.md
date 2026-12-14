@@ -14,13 +14,9 @@ Currently exploring systems engineering, MLOps and open source.
 Feel free to explore my repositories, raise issues or submit PRs.  
 You can find more of my work [here](https://bipasha-biswas.pages.dev/) or simply [say hello](mailto:bipashab497@gmail.com).
 
-*Happy coding!* â˜•
+*Happy coding!* 
 
-<br>
 
-<img src="https://github-readme-stats.vercel.app/api?username=BipashaBi&include_all_commits=true&show_icons=true&line_height=20&title_color=F5B97D&icon_color=F5B97D&text_color=D3D3D3&bg_color=0,0D1117,163832&hide_border=true" alt="Bipasha's GitHub Stats"/>
-
-<br><br>
 
 *Here's a random developer joke for you.*
 
